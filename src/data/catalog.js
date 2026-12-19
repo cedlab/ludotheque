@@ -7,7 +7,7 @@
 // Les informations (joueurs, durée, âge, comptage) sont celles des boîtes et
 // restent modifiables dans l'app.
 
-export const CATALOG_VERSION = 20;
+export const CATALOG_VERSION = 21;
 const T = Date.UTC(2024, 0, 1);
 // Date de la dernière révision du catalogue (v3 : vignettes). Plus récente que
 // les versions précédentes : un jeu non modifié sur le téléphone reçoit la
@@ -207,6 +207,9 @@ const GAMES = [
   ['Ganymède', 2, 4, 30, 14, HIGH, { status: 'tested', notes: 'Recruter des colons, les faire voyager vers Mars puis Ganymède, et lancer des vaisseaux vers des planètes lointaines. 20 à 40 min.' }],
   // Ajouts (version 20)
   ['La Vallée des Tori', 1, 4, 30, 10, HIGH, { status: 'totest', notes: 'Choisir des tuiles de paysage et les placer sur son plateau pour composer le plus beau tableau, en respectant les conditions de chaque paysage.' }],
+  // Ajouts (version 21)
+  ['Domino Up', 1, 4, 10, 3, HIGH, { status: 'totest', notes: 'Djeco : 28 dominos en bois en forme d’animaux, à associer par couleur, à plat puis debout. Nombre de joueurs à vérifier.' }],
+  ['Mémotager', 2, 6, 15, 3, HIGH, { status: 'totest', notes: 'Vilac : mémo en bois, être le premier à récolter tous les légumes en évitant les lapins chipeurs. Avec un mini loto des recettes. Durée à vérifier.' }],
 ];
 
 /**
@@ -268,6 +271,8 @@ const STYLES = {
   'Invocations': ['cartes', 'strategie'],
   'Ganymède': ['strategie', 'cartes'],
   'La Vallée des Tori': ['famille', 'reflexion'],
+  'Domino Up': ['enfants'],
+  'Mémotager': ['enfants', 'famille'],
   'Noé': ['cartes', 'famille'],
   'Wave': ['coop', 'cartes'],
   'Saboteur': ['bluff', 'cartes', 'ambiance'],
@@ -394,7 +399,7 @@ const PUBLISHERS = {
   'Ceci n’est pas une pomme': 'Smart Games',
   'Escargots… Prêts ? Partez !': 'HABA', 'Pyramide d’animaux': 'HABA', 'La Fée aux fleurs': 'HABA',
   'Rhino Hero Junior': 'HABA', 'À toi de deviner !': 'HABA',
-  'Little Cooperation': 'Djeco', 'Tactilo Loto': 'Djeco',
+  'Little Cooperation': 'Djeco', 'Tactilo Loto': 'Djeco', 'Domino Up': 'Djeco', 'Mémotager': 'Vilac',
   'Rush Hour': 'ThinkFun', 'Gravity Maze': 'ThinkFun',
   'Point City': 'Gigamic', 'Akropolis': 'Gigamic', 'Bazar Bizarre 2.0': 'Gigamic', 'Texto!': 'Gigamic', 'Médiévallons': 'Gigamic',
   'Similo : Animaux sauvages': 'Gigamic', 'Similo : Mythes': 'Gigamic', 'Pick Picknic': 'Gigamic',
@@ -472,7 +477,7 @@ const ICONS = {
   'So Clover!': '🍀', 'The Crew : Mission sous-marine': '🐙', 'Dixit': '🖼️', 'Zombie Kidz Évolution': '🧟',
   'Dragomino': '🐉', 'Unlock!': '🔐', 'Heat : Pedal to the Metal': '🏎️',
   'Loco Circus': '🚂', 'IQ Love': '💖', 'La Fée aux fleurs': '🧚', 'Little Cooperation': '🦭', 'Rhino Hero Junior': '🦏',
-  'Keekee': '🐒', 'Tactilo Loto': '✋', 'Château Logique': '🏰', 'Dune : Imperium': '🪱', 'Point City': '🏙️', 'Invocations': '✨', 'Ganymède': '🪐', 'La Vallée des Tori': '⛩️',
+  'Keekee': '🐒', 'Tactilo Loto': '✋', 'Château Logique': '🏰', 'Dune : Imperium': '🪱', 'Point City': '🏙️', 'Invocations': '✨', 'Ganymède': '🪐', 'La Vallée des Tori': '⛩️', 'Domino Up': '🐻', 'Mémotager': '🥕',
   'Noé': '🛶',
   'Wave': '🏄',
   'Saboteur': '⛏️',
