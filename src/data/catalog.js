@@ -7,7 +7,7 @@
 // Les informations (joueurs, durée, âge, comptage) sont celles des boîtes et
 // restent modifiables dans l'app.
 
-export const CATALOG_VERSION = 18;
+export const CATALOG_VERSION = 19;
 const T = Date.UTC(2024, 0, 1);
 // Date de la dernière révision du catalogue (v3 : vignettes). Plus récente que
 // les versions précédentes : un jeu non modifié sur le téléphone reçoit la
@@ -203,6 +203,8 @@ const GAMES = [
   ['Point City', 1, 4, 30, 10, HIGH, { status: 'totest', notes: 'Draft de cartes : on récupère ressources et bâtiments pour construire la ville qui rapporte le plus de points.' }],
   // Ajouts (version 18) : nouveaux jeux de la maison
   ['Invocations', 1, 4, 30, 10, HIGH, { notes: 'Éditeur et comptage à vérifier sur la boîte.' }],
+  // Ajouts (version 19)
+  ['Ganymède', 2, 4, 30, 14, HIGH, { status: 'tested', notes: 'Recruter des colons, les faire voyager vers Mars puis Ganymède, et lancer des vaisseaux vers des planètes lointaines. 20 à 40 min.' }],
 ];
 
 /**
@@ -262,6 +264,7 @@ const STYLES = {
   'Dune : Imperium': ['strategie', 'cartes'],
   'Point City': ['cartes', 'strategie', 'famille'],
   'Invocations': ['cartes', 'strategie'],
+  'Ganymède': ['strategie', 'cartes'],
   'Noé': ['cartes', 'famille'],
   'Wave': ['coop', 'cartes'],
   'Saboteur': ['bluff', 'cartes', 'ambiance'],
@@ -432,7 +435,7 @@ const PUBLISHERS = {
   'Secret Identity': 'Funnyfox',
   'Ark Nova': 'Super Meeple',
   'Azul': 'Plan B Games',
-  'Sur les traces de Darwin': 'Sorry We Are French',
+  'Sur les traces de Darwin': 'Sorry We Are French', 'Ganymède': 'Sorry We Are French',
   'Fiesta de los Muertos': 'Oldchap Games',
   'Zenith': 'Play Punk',
   'Yokai': 'Bankiiiz Editions',
@@ -466,7 +469,7 @@ const ICONS = {
   'So Clover!': '🍀', 'The Crew : Mission sous-marine': '🐙', 'Dixit': '🖼️', 'Zombie Kidz Évolution': '🧟',
   'Dragomino': '🐉', 'Unlock!': '🔐', 'Heat : Pedal to the Metal': '🏎️',
   'Loco Circus': '🚂', 'IQ Love': '💖', 'La Fée aux fleurs': '🧚', 'Little Cooperation': '🦭', 'Rhino Hero Junior': '🦏',
-  'Keekee': '🐒', 'Tactilo Loto': '✋', 'Château Logique': '🏰', 'Dune : Imperium': '🪱', 'Point City': '🏙️', 'Invocations': '✨',
+  'Keekee': '🐒', 'Tactilo Loto': '✋', 'Château Logique': '🏰', 'Dune : Imperium': '🪱', 'Point City': '🏙️', 'Invocations': '✨', 'Ganymède': '🪐',
   'Noé': '🛶',
   'Wave': '🏄',
   'Saboteur': '⛏️',
