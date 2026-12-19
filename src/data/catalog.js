@@ -7,7 +7,7 @@
 // Les informations (joueurs, durée, âge, comptage) sont celles des boîtes et
 // restent modifiables dans l'app.
 
-export const CATALOG_VERSION = 19;
+export const CATALOG_VERSION = 20;
 const T = Date.UTC(2024, 0, 1);
 // Date de la dernière révision du catalogue (v3 : vignettes). Plus récente que
 // les versions précédentes : un jeu non modifié sur le téléphone reçoit la
@@ -205,6 +205,8 @@ const GAMES = [
   ['Invocations', 1, 4, 30, 10, HIGH, { notes: 'Éditeur et comptage à vérifier sur la boîte.' }],
   // Ajouts (version 19)
   ['Ganymède', 2, 4, 30, 14, HIGH, { status: 'tested', notes: 'Recruter des colons, les faire voyager vers Mars puis Ganymède, et lancer des vaisseaux vers des planètes lointaines. 20 à 40 min.' }],
+  // Ajouts (version 20)
+  ['La Vallée des Tori', 1, 4, 30, 10, HIGH, { status: 'totest', notes: 'Choisir des tuiles de paysage et les placer sur son plateau pour composer le plus beau tableau, en respectant les conditions de chaque paysage.' }],
 ];
 
 /**
@@ -265,6 +267,7 @@ const STYLES = {
   'Point City': ['cartes', 'strategie', 'famille'],
   'Invocations': ['cartes', 'strategie'],
   'Ganymède': ['strategie', 'cartes'],
+  'La Vallée des Tori': ['famille', 'reflexion'],
   'Noé': ['cartes', 'famille'],
   'Wave': ['coop', 'cartes'],
   'Saboteur': ['bluff', 'cartes', 'ambiance'],
@@ -449,7 +452,7 @@ const PUBLISHERS = {
   'Duck & Cover': 'Captain Games',
   'Croâ !': 'Morning',
   'Forêt Mixte': 'Lookout Games',
-  'Les Caprices du Roi': 'Origames',
+  'Les Caprices du Roi': 'Origames', 'La Vallée des Tori': 'Origames',
   'Les Loups-Garous de Thiercelieux': 'Lui-même',
   'Rubik’s Race': 'Spin Master',
   'Pokémon : Académie de Combat': 'The Pokémon Company',
@@ -469,7 +472,7 @@ const ICONS = {
   'So Clover!': '🍀', 'The Crew : Mission sous-marine': '🐙', 'Dixit': '🖼️', 'Zombie Kidz Évolution': '🧟',
   'Dragomino': '🐉', 'Unlock!': '🔐', 'Heat : Pedal to the Metal': '🏎️',
   'Loco Circus': '🚂', 'IQ Love': '💖', 'La Fée aux fleurs': '🧚', 'Little Cooperation': '🦭', 'Rhino Hero Junior': '🦏',
-  'Keekee': '🐒', 'Tactilo Loto': '✋', 'Château Logique': '🏰', 'Dune : Imperium': '🪱', 'Point City': '🏙️', 'Invocations': '✨', 'Ganymède': '🪐',
+  'Keekee': '🐒', 'Tactilo Loto': '✋', 'Château Logique': '🏰', 'Dune : Imperium': '🪱', 'Point City': '🏙️', 'Invocations': '✨', 'Ganymède': '🪐', 'La Vallée des Tori': '⛩️',
   'Noé': '🛶',
   'Wave': '🏄',
   'Saboteur': '⛏️',
